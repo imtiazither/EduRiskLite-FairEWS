@@ -8,6 +8,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+
 from src.config import DATA_PATH_CANDIDATES, POSITIVE_CLASS, TARGET_COLUMN
 
 def resolve_data_path(data_path: Path | None = None) -> Path:
@@ -45,6 +46,7 @@ def format_feature_name(column_name: str) -> str:
     readable_name = " ".join(formatted_words)
     readable_name = readable_name.replace("1St", "1st").replace("2Nd", "2nd")
     return readable_name
+
 
 def load_dataset(data_path: Path | None = None) -> pd.DataFrame:
     """Load the dataset and attach a synthetic record identifier."""
