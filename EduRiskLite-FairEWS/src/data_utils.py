@@ -46,7 +46,6 @@ def format_feature_name(column_name: str) -> str:
     readable_name = readable_name.replace("1St", "1st").replace("2Nd", "2nd")
     return readable_name
 
-
 def load_dataset(data_path: Path | None = None) -> pd.DataFrame:
     """Load the dataset and attach a synthetic record identifier."""
     csv_path = resolve_data_path(data_path)
