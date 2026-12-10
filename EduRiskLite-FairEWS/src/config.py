@@ -32,6 +32,7 @@ RISK_ACTIONS = {
 }
 
 
+
 # These variables are treated as numeric magnitudes rather than code-based categories.
 NUMERIC_FEATURES = [
     "application_order",
