@@ -42,7 +42,6 @@ def format_feature_name(column_name: str) -> str:
         else:
             formatted_words.append(word.capitalize())
 
-    
     readable_name = " ".join(formatted_words)
     readable_name = readable_name.replace("1St", "1st").replace("2Nd", "2nd")
     return readable_name
