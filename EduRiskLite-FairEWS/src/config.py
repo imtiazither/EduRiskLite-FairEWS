@@ -31,7 +31,6 @@ RISK_ACTIONS = {
     "High": "Start proactive outreach within 72 hours and connect the student to academic, advising, and financial support.",
 }
 
-
 # These variables are treated as numeric magnitudes rather than code-based categories.
 NUMERIC_FEATURES = [
     "application_order",
